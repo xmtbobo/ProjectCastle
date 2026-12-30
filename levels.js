@@ -947,7 +947,7 @@ window.GAME_LEVELS = {
         "name": "天险城",
         "x": 833,
         "y": 47,
-        "power": 320,
+        "power": 200,
         "owner": "enemy",
         "bastion": true,
         "title": "北方高山上的要塞"
@@ -1517,7 +1517,7 @@ window.GAME_LEVELS = {
         "b": "Q",
         "strategic": false,
         "bend": 40,
-        "kind": "小路",
+        "kind": "迷雾道路",
         "index": 60
       },
       {
@@ -1616,16 +1616,16 @@ window.GAME_LEVELS = {
         "b": "R2",
         "strategic": false,
         "bend": -45,
-        "kind": "小路",
+        "kind": "迷雾道路",
         "index": 59
       },
       {
         "id": "T-R2",
-        "a": "T",
-        "b": "R2",
+        "a": "R2",
+        "b": "T",
         "strategic": false,
-        "bend": 60,
-        "kind": "小路",
+        "bend": -60,
+        "kind": "迷雾道路",
         "index": 60
       },
       {
