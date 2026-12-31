@@ -1621,10 +1621,10 @@ window.GAME_LEVELS = {
       },
       {
         "id": "T-R2",
-        "a": "R2",
-        "b": "T",
+        "a": "T",
+        "b": "R2",
         "strategic": false,
-        "bend": -60,
+        "bend": 60,
         "kind": "迷雾道路",
         "index": 60
       },
@@ -1735,6 +1735,985 @@ window.GAME_LEVELS = {
         "bend": 0,
         "kind": "大道",
         "index": 67
+      }
+    ]
+  },
+  "level3": {
+    "name": "第三关 · 风暴之眼",
+    "start": "A",
+    "intro": "晨星堡的远征军抵达风暴边境。",
+    "castles": [
+      {
+        "id": "A",
+        "name": "晨星堡",
+        "x": 287,
+        "y": 283,
+        "power": 70,
+        "owner": "player",
+        "title": "远征军在风暴边境的落脚点",
+        "basePower": 300
+      },
+      {
+        "id": "B",
+        "name": "破败村落",
+        "x": 376,
+        "y": 181,
+        "power": 22,
+        "owner": "neutral",
+        "title": "北侧林缘的小村"
+      },
+      {
+        "id": "C",
+        "name": "麦浪堡",
+        "x": 435,
+        "y": 373,
+        "power": 89,
+        "owner": "neutral",
+        "title": "南方麦田中的堡垒",
+        "basePower": 89
+      },
+      {
+        "id": "P",
+        "name": "鸦羽村",
+        "x": 476,
+        "y": 78,
+        "power": 18,
+        "owner": "neutral",
+        "title": "黑狮关背后的村落"
+      },
+      {
+        "id": "Q",
+        "name": "弗朗克庄园",
+        "x": 607,
+        "y": 477,
+        "power": 162,
+        "owner": "neutral",
+        "title": "南方林地深处的村落",
+        "basePower": 404
+      },
+      {
+        "id": "G",
+        "name": "伊比尔关卡",
+        "x": 1127,
+        "y": 414,
+        "power": 560,
+        "owner": "enemy",
+        "bastion": true,
+        "title": "需要南北支点合围的雄关",
+        "bastionDefense": 397
+      },
+      {
+        "id": "E",
+        "name": "荒狼哨",
+        "x": 797,
+        "y": 700,
+        "power": 45,
+        "owner": "enemy",
+        "title": "游荡在南境的荒狼军哨所"
+      },
+      {
+        "id": "R",
+        "name": "达摩克里斯教堂",
+        "x": 805,
+        "y": 61,
+        "power": 20,
+        "owner": "enemy",
+        "title": "藏在溪流之后的古老修院"
+      },
+      {
+        "id": "S",
+        "name": "银泉村",
+        "x": 1055,
+        "y": 661,
+        "power": 24,
+        "owner": "neutral",
+        "title": "银泉旁的南方支点"
+      },
+      {
+        "id": "H",
+        "name": "雾隐堡垒",
+        "x": 920,
+        "y": 533,
+        "power": 377,
+        "owner": "enemy",
+        "bastion": true,
+        "title": "守卫风暴之眼的雷霆要塞",
+        "basePower": 624,
+        "bastionDefense": 999
+      },
+      {
+        "id": "N",
+        "name": "风暴王座",
+        "x": 1237,
+        "y": 557,
+        "power": 1200,
+        "owner": "enemy",
+        "boss": true,
+        "bastion": true,
+        "title": "风暴之眼的唯一王城",
+        "bastionDefense": 860
+      },
+      {
+        "id": "R1",
+        "name": "渔村",
+        "x": 174,
+        "y": 240,
+        "power": 30,
+        "owner": "neutral",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R2",
+        "name": "伊斯凡塔要塞",
+        "x": 690,
+        "y": 321,
+        "power": 400,
+        "owner": "enemy",
+        "title": "编辑器新建城堡",
+        "basePower": 600
+      },
+      {
+        "id": "R3",
+        "name": "戍边关卡",
+        "x": 241,
+        "y": 79,
+        "power": 15,
+        "owner": "enemy",
+        "title": "编辑器新建城堡",
+        "basePower": 45
+      },
+      {
+        "id": "R4",
+        "name": "“封喉”",
+        "x": 152,
+        "y": 426,
+        "power": 550,
+        "owner": "enemy",
+        "title": "编辑器新建城堡",
+        "basePower": 570
+      },
+      {
+        "id": "DAM",
+        "name": "永恒之剑“达摩克里斯”",
+        "x": 969,
+        "y": 110,
+        "power": 196,
+        "basePower": 1000,
+        "owner": "enemy",
+        "title": "编辑器新建城堡",
+        "bastion": true,
+        "bastionDefense": 1500
+      },
+      {
+        "id": "R5",
+        "name": "小约瑟夫港口",
+        "x": 339,
+        "y": 657,
+        "power": 29,
+        "basePower": 53,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R6",
+        "name": "西部军营",
+        "x": 25,
+        "y": 226,
+        "power": 65,
+        "basePower": 120,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R7",
+        "name": "比萨角",
+        "x": 35,
+        "y": 568,
+        "power": 24,
+        "basePower": 24,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R8",
+        "name": "平原驿站",
+        "x": 309,
+        "y": 468,
+        "power": 26,
+        "basePower": 26,
+        "owner": "neutral",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R9",
+        "name": "灰色小镇",
+        "x": 605,
+        "y": 234,
+        "power": 42,
+        "basePower": 42,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R10",
+        "name": "伊斯凡塔前哨",
+        "x": 537,
+        "y": 345,
+        "power": 21,
+        "basePower": 21,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R11",
+        "name": "白色小镇",
+        "x": 782,
+        "y": 409,
+        "power": 35,
+        "basePower": 35,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R12",
+        "name": "伊比尔村",
+        "x": 1006,
+        "y": 309,
+        "power": 27,
+        "basePower": 29,
+        "owner": "neutral",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R13",
+        "name": "莱索村",
+        "x": 588,
+        "y": 642,
+        "power": 15,
+        "basePower": 15,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R14",
+        "name": "达摩克里斯兵营",
+        "x": 1117,
+        "y": 197,
+        "power": 47,
+        "basePower": 150,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R15",
+        "name": "达摩克里斯运兵线",
+        "x": 1220,
+        "y": 279,
+        "power": 30,
+        "basePower": 30,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R16",
+        "name": "伊比尔矿坑",
+        "x": 940,
+        "y": 414,
+        "power": 88,
+        "basePower": 99,
+        "owner": "neutral",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R17",
+        "name": "哨兵堡垒",
+        "x": 1298,
+        "y": 407,
+        "power": 105,
+        "basePower": 105,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R18",
+        "name": "王座后方",
+        "x": 1302,
+        "y": 670,
+        "power": 18,
+        "basePower": 45,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R19",
+        "name": "达摩克里斯后方",
+        "x": 1294,
+        "y": 157,
+        "power": 23,
+        "basePower": 30,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R20",
+        "name": "风暴远野",
+        "x": 1077,
+        "y": 549,
+        "power": 33,
+        "basePower": 33,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      },
+      {
+        "id": "R21",
+        "name": "风暴驿站",
+        "x": 771,
+        "y": 514,
+        "power": 19,
+        "basePower": 19,
+        "owner": "enemy",
+        "title": "编辑器新建城堡"
+      }
+    ],
+    "edges": [
+      {
+        "id": "A-B",
+        "a": "A",
+        "b": "B",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 0
+      },
+      {
+        "id": "A-C",
+        "a": "A",
+        "b": "C",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 1
+      },
+      {
+        "id": "B-P",
+        "a": "B",
+        "b": "P",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 4
+      },
+      {
+        "id": "C-Q",
+        "a": "C",
+        "b": "Q",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 5
+      },
+      {
+        "id": "P-R",
+        "a": "P",
+        "b": "R",
+        "strategic": false,
+        "bend": 0,
+        "kind": "迷雾道路",
+        "index": 8
+      },
+      {
+        "id": "Q-S",
+        "a": "Q",
+        "b": "S",
+        "strategic": false,
+        "bend": 70,
+        "kind": "迷雾道路",
+        "index": 10
+      },
+      {
+        "id": "G-H",
+        "a": "G",
+        "b": "H",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 13
+      },
+      {
+        "id": "G-N",
+        "a": "G",
+        "b": "N",
+        "strategic": true,
+        "bend": 100,
+        "kind": "大道",
+        "index": 14
+      },
+      {
+        "id": "S-N",
+        "a": "S",
+        "b": "N",
+        "strategic": false,
+        "bend": 35,
+        "kind": "小路",
+        "index": 17
+      },
+      {
+        "id": "E-Q",
+        "a": "Q",
+        "b": "E",
+        "strategic": false,
+        "bend": 45,
+        "kind": "迷雾道路",
+        "index": 18
+      },
+      {
+        "id": "E-S",
+        "a": "E",
+        "b": "S",
+        "strategic": false,
+        "bend": 30,
+        "kind": "小路",
+        "index": 19
+      },
+      {
+        "id": "R4-A",
+        "a": "R4",
+        "b": "A",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 20
+      },
+      {
+        "id": "A-R1",
+        "a": "A",
+        "b": "R1",
+        "strategic": false,
+        "bend": -35,
+        "kind": "迷雾道路",
+        "index": 21
+      },
+      {
+        "id": "R3-R1",
+        "a": "R3",
+        "b": "R1",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 22
+      },
+      {
+        "id": "B-R3",
+        "a": "B",
+        "b": "R3",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 23
+      },
+      {
+        "id": "R3-P",
+        "a": "R3",
+        "b": "P",
+        "strategic": false,
+        "bend": -85,
+        "kind": "小路",
+        "index": 24
+      },
+      {
+        "id": "C-B",
+        "a": "C",
+        "b": "B",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 17
+      },
+      {
+        "id": "R6-R4",
+        "a": "R6",
+        "b": "R4",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 18
+      },
+      {
+        "id": "R3-R6",
+        "a": "R3",
+        "b": "R6",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 19
+      },
+      {
+        "id": "R6-R1",
+        "a": "R6",
+        "b": "R1",
+        "strategic": false,
+        "bend": -45,
+        "kind": "小路",
+        "index": 20
+      },
+      {
+        "id": "R1-P",
+        "a": "R1",
+        "b": "P",
+        "strategic": false,
+        "bend": -70,
+        "kind": "小路",
+        "index": 21
+      },
+      {
+        "id": "C-R8",
+        "a": "C",
+        "b": "R8",
+        "strategic": false,
+        "bend": -55,
+        "kind": "迷雾道路",
+        "index": 22
+      },
+      {
+        "id": "R8-A",
+        "a": "A",
+        "b": "R8",
+        "strategic": false,
+        "bend": 0,
+        "kind": "迷雾道路",
+        "index": 23
+      },
+      {
+        "id": "R4-R8",
+        "a": "R4",
+        "b": "R8",
+        "strategic": false,
+        "bend": 35,
+        "kind": "小路",
+        "index": 24
+      },
+      {
+        "id": "R5-Q",
+        "a": "R5",
+        "b": "Q",
+        "strategic": false,
+        "bend": 65,
+        "kind": "小路",
+        "index": 25
+      },
+      {
+        "id": "R5-R7",
+        "a": "R5",
+        "b": "R7",
+        "strategic": false,
+        "bend": -60,
+        "kind": "小路",
+        "index": 26
+      },
+      {
+        "id": "R7-R4",
+        "a": "R7",
+        "b": "R4",
+        "strategic": true,
+        "bend": 0,
+        "kind": "小路",
+        "index": 27
+      },
+      {
+        "id": "R5-R4",
+        "a": "R5",
+        "b": "R4",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 28
+      },
+      {
+        "id": "R5-C",
+        "a": "C",
+        "b": "R5",
+        "strategic": false,
+        "bend": 0,
+        "kind": "迷雾道路",
+        "index": 29
+      },
+      {
+        "id": "R5-R8",
+        "a": "R5",
+        "b": "R8",
+        "strategic": false,
+        "bend": 0,
+        "kind": "小路",
+        "index": 30
+      },
+      {
+        "id": "R9-R2",
+        "a": "R9",
+        "b": "R2",
+        "strategic": false,
+        "bend": -55,
+        "kind": "小路",
+        "index": 31
+      },
+      {
+        "id": "R10-R2",
+        "a": "R10",
+        "b": "R2",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 32
+      },
+      {
+        "id": "R10-C",
+        "a": "R10",
+        "b": "C",
+        "strategic": false,
+        "bend": 15,
+        "kind": "小路",
+        "index": 33
+      },
+      {
+        "id": "R9-R10",
+        "a": "R9",
+        "b": "R10",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 34
+      },
+      {
+        "id": "R9-C",
+        "a": "R9",
+        "b": "C",
+        "strategic": false,
+        "bend": 75,
+        "kind": "小路",
+        "index": 35
+      },
+      {
+        "id": "R9-P",
+        "a": "R9",
+        "b": "P",
+        "strategic": false,
+        "bend": -30,
+        "kind": "小路",
+        "index": 36
+      },
+      {
+        "id": "R9-B",
+        "a": "R9",
+        "b": "B",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 37
+      },
+      {
+        "id": "R9-DAM",
+        "a": "R9",
+        "b": "DAM",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 38
+      },
+      {
+        "id": "R2-DAM",
+        "a": "R2",
+        "b": "DAM",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 39
+      },
+      {
+        "id": "R11-DAM",
+        "a": "R11",
+        "b": "DAM",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 40
+      },
+      {
+        "id": "Q-R11",
+        "a": "Q",
+        "b": "R11",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 42
+      },
+      {
+        "id": "R2-R12",
+        "a": "R2",
+        "b": "R12",
+        "strategic": false,
+        "bend": 40,
+        "kind": "小路",
+        "index": 43
+      },
+      {
+        "id": "R14-R",
+        "a": "R14",
+        "b": "R",
+        "strategic": false,
+        "bend": 120,
+        "kind": "小路",
+        "index": 44
+      },
+      {
+        "id": "R12-R14",
+        "a": "R12",
+        "b": "R14",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 45
+      },
+      {
+        "id": "DAM-R14",
+        "a": "DAM",
+        "b": "R14",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 47
+      },
+      {
+        "id": "R2-Q",
+        "a": "R2",
+        "b": "Q",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 48
+      },
+      {
+        "id": "R11-R2",
+        "a": "R11",
+        "b": "R2",
+        "strategic": true,
+        "bend": 0,
+        "kind": "大道",
+        "index": 48
+      },
+      {
+        "id": "E-R13",
+        "a": "E",
+        "b": "R13",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 50
+      },
+      {
+        "id": "G-R17",
+        "a": "G",
+        "b": "R17",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 51
+      },
+      {
+        "id": "R15-R17",
+        "a": "R15",
+        "b": "R17",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 52
+      },
+      {
+        "id": "N-R17",
+        "a": "N",
+        "b": "R17",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 53
+      },
+      {
+        "id": "R14-R15",
+        "a": "R14",
+        "b": "R15",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 54
+      },
+      {
+        "id": "R16-G",
+        "a": "R16",
+        "b": "G",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 55
+      },
+      {
+        "id": "R12-G",
+        "a": "R12",
+        "b": "G",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 56
+      },
+      {
+        "id": "R12-R16",
+        "a": "R12",
+        "b": "R16",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 57
+      },
+      {
+        "id": "R11-H",
+        "a": "R11",
+        "b": "H",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 58
+      },
+      {
+        "id": "R16-R11",
+        "a": "R16",
+        "b": "R11",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 59
+      },
+      {
+        "id": "H-E",
+        "a": "H",
+        "b": "E",
+        "strategic": false,
+        "bend": 0,
+        "kind": "迷雾道路",
+        "index": 60
+      },
+      {
+        "id": "S-R18",
+        "a": "S",
+        "b": "R18",
+        "strategic": false,
+        "bend": 15,
+        "kind": "小路",
+        "index": 61
+      },
+      {
+        "id": "DAM-R19",
+        "a": "DAM",
+        "b": "R19",
+        "strategic": false,
+        "bend": -75,
+        "kind": "小路",
+        "index": 62
+      },
+      {
+        "id": "R18-R19",
+        "a": "R18",
+        "b": "R19",
+        "strategic": false,
+        "bend": 130,
+        "kind": "大道",
+        "index": 63
+      },
+      {
+        "id": "N-R20",
+        "a": "N",
+        "b": "R20",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 64
+      },
+      {
+        "id": "H-R20",
+        "a": "H",
+        "b": "R20",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 65
+      },
+      {
+        "id": "R18-E",
+        "a": "R18",
+        "b": "E",
+        "strategic": false,
+        "bend": -90,
+        "kind": "小路",
+        "index": 66
+      },
+      {
+        "id": "Q-R21",
+        "a": "Q",
+        "b": "R21",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 67
+      },
+      {
+        "id": "H-R21",
+        "a": "H",
+        "b": "R21",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 68
+      },
+      {
+        "id": "R14-P",
+        "a": "P",
+        "b": "R14",
+        "strategic": false,
+        "bend": 60,
+        "kind": "迷雾道路",
+        "index": 69
+      },
+      {
+        "id": "R10-Q",
+        "a": "R10",
+        "b": "Q",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 70
+      },
+      {
+        "id": "DAM-R",
+        "a": "DAM",
+        "b": "R",
+        "strategic": true,
+        "bend": 0,
+        "kind": "小路",
+        "index": 70
+      },
+      {
+        "id": "H-R13",
+        "a": "H",
+        "b": "R13",
+        "strategic": false,
+        "bend": 0,
+        "kind": "迷雾道路",
+        "index": 70
+      },
+      {
+        "id": "H-S",
+        "a": "H",
+        "b": "S",
+        "strategic": false,
+        "bend": 0,
+        "kind": "迷雾道路",
+        "index": 70
       }
     ]
   }
