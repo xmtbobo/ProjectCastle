@@ -65,17 +65,17 @@ window.GAME_LEVELS = {
         "y": 200,
         "power": 210,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "必须寻找敌后支点合围的北线坚城"
       },
       {
         "id": "H",
         "name": "十字堡",
-        "x": 555,
-        "y": 500,
+        "x": 575,
+        "y": 506,
         "power": 245,
         "owner": "neutral",
-        "bastion": true,
+        "bastion": false,
         "title": "需要多路合围的南方枢纽"
       },
       {
@@ -104,17 +104,17 @@ window.GAME_LEVELS = {
         "y": 350,
         "power": 340,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "正面防线的中央门锁"
       },
       {
         "id": "L",
         "name": "黑橡堡",
-        "x": 764,
-        "y": 660,
+        "x": 744,
+        "y": 648,
         "power": 300,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "正面防线的南门锁"
       },
       {
@@ -124,7 +124,7 @@ window.GAME_LEVELS = {
         "y": 176,
         "power": 460,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "王都北侧的高墙"
       },
       {
@@ -135,7 +135,7 @@ window.GAME_LEVELS = {
         "power": 780,
         "owner": "enemy",
         "boss": true,
-        "bastion": true,
+        "bastion": false,
         "title": "必须深入腹地才能攻破的王座"
       },
       {
@@ -758,7 +758,7 @@ window.GAME_LEVELS = {
         "a": "R",
         "b": "T",
         "strategic": false,
-        "bend": 45,
+        "bend": 15,
         "kind": "小路",
         "index": 57
       },
@@ -821,7 +821,7 @@ window.GAME_LEVELS = {
         "a": "H",
         "b": "R",
         "strategic": false,
-        "bend": -95,
+        "bend": -20,
         "kind": "小路",
         "index": 64
       },
@@ -920,7 +920,7 @@ window.GAME_LEVELS = {
         "y": 162,
         "power": 460,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "阻挡北路的核心坚城"
       },
       {
@@ -930,14 +930,14 @@ window.GAME_LEVELS = {
         "y": 625,
         "power": 130,
         "owner": "neutral",
-        "bastion": true,
+        "bastion": false,
         "title": "南部道路的交叉锁钥"
       },
       {
         "id": "I",
         "name": "荒旗垒",
-        "x": 786,
-        "y": 765,
+        "x": 790,
+        "y": 764,
         "power": 99,
         "owner": "enemy",
         "title": "南方荒地的驻军"
@@ -945,11 +945,11 @@ window.GAME_LEVELS = {
       {
         "id": "J",
         "name": "天险城",
-        "x": 833,
-        "y": 47,
+        "x": 822,
+        "y": 44,
         "power": 200,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "北方高山上的要塞"
       },
       {
@@ -959,7 +959,7 @@ window.GAME_LEVELS = {
         "y": 350,
         "power": 670,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "东侧正面高墙"
       },
       {
@@ -969,17 +969,17 @@ window.GAME_LEVELS = {
         "y": 591,
         "power": 300,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "东南密林中的坚城"
       },
       {
         "id": "M",
         "name": "金戈关",
-        "x": 1242,
-        "y": 134,
+        "x": 1240,
+        "y": 136,
         "power": 460,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "王都外围的北门"
       },
       {
@@ -990,7 +990,7 @@ window.GAME_LEVELS = {
         "power": 780,
         "owner": "enemy",
         "boss": true,
-        "bastion": true,
+        "bastion": false,
         "title": "远东迷雾中的最终王座"
       },
       {
@@ -1000,7 +1000,7 @@ window.GAME_LEVELS = {
         "y": 709,
         "power": 400,
         "owner": "enemy",
-        "bastion": true,
+        "bastion": false,
         "title": "王都外围的南门"
       },
       {
@@ -1101,7 +1101,7 @@ window.GAME_LEVELS = {
         "power": 780,
         "owner": "enemy",
         "boss": true,
-        "bastion": true,
+        "bastion": false,
         "title": "西方迷雾中的另一座王都"
       },
       {
