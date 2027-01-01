@@ -14,19 +14,10 @@ window.GAME_LEVELS = {
         "title": "远征的起点"
       },
       {
-        "id": "B",
-        "name": "苔石城",
-        "x": 205,
-        "y": 190,
-        "power": 20,
-        "owner": "neutral",
-        "title": "通往北境的门户"
-      },
-      {
         "id": "C",
         "name": "河湾寨",
-        "x": 210,
-        "y": 610,
+        "x": 223,
+        "y": 394,
         "power": 22,
         "owner": "neutral",
         "title": "通往南方的门户"
@@ -34,8 +25,8 @@ window.GAME_LEVELS = {
       {
         "id": "D",
         "name": "松塔关",
-        "x": 355,
-        "y": 100,
+        "x": 457,
+        "y": 225,
         "power": 24,
         "owner": "neutral",
         "title": "北侧山口的小城"
@@ -52,21 +43,11 @@ window.GAME_LEVELS = {
       {
         "id": "F",
         "name": "芦荡城",
-        "x": 360,
-        "y": 710,
+        "x": 224,
+        "y": 623,
         "power": 24,
         "owner": "neutral",
         "title": "南方湿地的据点"
-      },
-      {
-        "id": "G",
-        "name": "赤旗寨",
-        "x": 545,
-        "y": 200,
-        "power": 210,
-        "owner": "enemy",
-        "bastion": false,
-        "title": "必须寻找敌后支点合围的北线坚城"
       },
       {
         "id": "H",
@@ -74,64 +55,25 @@ window.GAME_LEVELS = {
         "x": 575,
         "y": 506,
         "power": 245,
-        "owner": "neutral",
+        "owner": "enemy",
         "bastion": false,
         "title": "需要多路合围的南方枢纽"
       },
       {
-        "id": "I",
-        "name": "南荒垒",
-        "x": 550,
-        "y": 735,
-        "power": 38,
-        "owner": "enemy",
-        "title": "荒原上的驻军"
-      },
-      {
-        "id": "J",
-        "name": "北境要塞",
-        "x": 720,
-        "y": 85,
-        "power": 320,
-        "owner": "enemy",
-        "bastion": true,
-        "title": "正面防线的北门锁"
-      },
-      {
         "id": "K",
         "name": "白石城",
-        "x": 745,
-        "y": 350,
+        "x": 930,
+        "y": 400,
         "power": 340,
         "owner": "enemy",
         "bastion": false,
         "title": "正面防线的中央门锁"
       },
       {
-        "id": "L",
-        "name": "黑橡堡",
-        "x": 744,
-        "y": 648,
-        "power": 300,
-        "owner": "enemy",
-        "bastion": false,
-        "title": "正面防线的南门锁"
-      },
-      {
-        "id": "M",
-        "name": "金穗关",
-        "x": 1119,
-        "y": 176,
-        "power": 460,
-        "owner": "enemy",
-        "bastion": false,
-        "title": "王都北侧的高墙"
-      },
-      {
         "id": "N",
         "name": "永夜王都",
-        "x": 1270,
-        "y": 405,
+        "x": 1258,
+        "y": 352,
         "power": 780,
         "owner": "enemy",
         "boss": true,
@@ -139,29 +81,19 @@ window.GAME_LEVELS = {
         "title": "必须深入腹地才能攻破的王座"
       },
       {
-        "id": "O",
-        "name": "落霞城",
-        "x": 991,
-        "y": 756,
-        "power": 400,
-        "owner": "enemy",
-        "bastion": true,
-        "title": "王都南侧的高墙"
-      },
-      {
         "id": "P",
         "name": "风哨屯",
-        "x": 616,
-        "y": 317,
-        "power": 16,
-        "owner": "enemy",
+        "x": 644,
+        "y": 373,
+        "power": 57,
+        "owner": "neutral",
         "title": "防线背后疏于守备的村落"
       },
       {
         "id": "Q",
         "name": "隐径寨",
-        "x": 856,
-        "y": 236,
+        "x": 952,
+        "y": 191,
         "power": 14,
         "owner": "enemy",
         "title": "小路尽头的薄弱据点"
@@ -169,17 +101,17 @@ window.GAME_LEVELS = {
       {
         "id": "R",
         "name": "芦花渡",
-        "x": 810,
-        "y": 501,
+        "x": 699,
+        "y": 665,
         "power": 15,
-        "owner": "enemy",
+        "owner": "neutral",
         "title": "敌后水路上的小渡口"
       },
       {
         "id": "S",
         "name": "鹰腹村",
-        "x": 910,
-        "y": 48,
+        "x": 1312,
+        "y": 72,
         "power": 18,
         "owner": "enemy",
         "title": "金穗关背后的薄弱村落"
@@ -187,44 +119,26 @@ window.GAME_LEVELS = {
       {
         "id": "T",
         "name": "晚樵村",
-        "x": 956,
-        "y": 475,
+        "x": 917,
+        "y": 635,
         "power": 17,
-        "owner": "enemy",
-        "title": "落霞城背后的薄弱村落"
-      },
-      {
-        "id": "U",
-        "name": "霜湖堡",
-        "x": 480,
-        "y": 45,
-        "power": 18,
         "owner": "neutral",
-        "title": "北方霜湖旁的小镇"
+        "title": "落霞城背后的薄弱村落"
       },
       {
         "id": "V",
         "name": "商旅栈",
-        "x": 367,
-        "y": 545,
+        "x": 418,
+        "y": 683,
         "power": 20,
         "owner": "neutral",
         "title": "商队往来的一处驿站"
       },
       {
-        "id": "W",
-        "name": "古塔垒",
-        "x": 1049,
-        "y": 317,
-        "power": 22,
-        "owner": "enemy",
-        "title": "腹地中央的旧瞭望塔"
-      },
-      {
         "id": "X",
         "name": "哨洞寨",
-        "x": 1160,
-        "y": 70,
+        "x": 1092,
+        "y": 61,
         "power": 14,
         "owner": "enemy",
         "title": "王都东北的隐蔽哨洞"
@@ -232,23 +146,14 @@ window.GAME_LEVELS = {
       {
         "id": "Y",
         "name": "船坞寨",
-        "x": 1170,
-        "y": 755,
+        "x": 1098,
+        "y": 518,
         "power": 16,
-        "owner": "enemy",
+        "owner": "neutral",
         "title": "王都东南的偏僻船坞"
       }
     ],
     "edges": [
-      {
-        "id": "A-B",
-        "a": "A",
-        "b": "B",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 0
-      },
       {
         "id": "A-C",
         "a": "A",
@@ -257,33 +162,6 @@ window.GAME_LEVELS = {
         "bend": 0,
         "kind": "大道",
         "index": 1
-      },
-      {
-        "id": "B-C",
-        "a": "B",
-        "b": "C",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 2
-      },
-      {
-        "id": "B-D",
-        "a": "B",
-        "b": "D",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 3
-      },
-      {
-        "id": "B-E",
-        "a": "B",
-        "b": "E",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 4
       },
       {
         "id": "C-E",
@@ -313,42 +191,6 @@ window.GAME_LEVELS = {
         "index": 7
       },
       {
-        "id": "D-G",
-        "a": "D",
-        "b": "G",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 8
-      },
-      {
-        "id": "D-J",
-        "a": "D",
-        "b": "J",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 9
-      },
-      {
-        "id": "D-U",
-        "a": "D",
-        "b": "U",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 10
-      },
-      {
-        "id": "E-G",
-        "a": "E",
-        "b": "G",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 11
-      },
-      {
         "id": "E-H",
         "a": "E",
         "b": "H",
@@ -356,15 +198,6 @@ window.GAME_LEVELS = {
         "bend": 0,
         "kind": "大道",
         "index": 12
-      },
-      {
-        "id": "E-K",
-        "a": "E",
-        "b": "K",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 13
       },
       {
         "id": "F-H",
@@ -376,15 +209,6 @@ window.GAME_LEVELS = {
         "index": 14
       },
       {
-        "id": "F-I",
-        "a": "F",
-        "b": "I",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 15
-      },
-      {
         "id": "F-V",
         "a": "F",
         "b": "V",
@@ -392,42 +216,6 @@ window.GAME_LEVELS = {
         "bend": 0,
         "kind": "大道",
         "index": 16
-      },
-      {
-        "id": "G-J",
-        "a": "G",
-        "b": "J",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 17
-      },
-      {
-        "id": "G-K",
-        "a": "G",
-        "b": "K",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 18
-      },
-      {
-        "id": "G-H",
-        "a": "G",
-        "b": "H",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 19
-      },
-      {
-        "id": "G-P",
-        "a": "G",
-        "b": "P",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 20
       },
       {
         "id": "H-K",
@@ -439,24 +227,6 @@ window.GAME_LEVELS = {
         "index": 21
       },
       {
-        "id": "H-L",
-        "a": "H",
-        "b": "L",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 22
-      },
-      {
-        "id": "H-I",
-        "a": "H",
-        "b": "I",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 23
-      },
-      {
         "id": "H-V",
         "a": "H",
         "b": "V",
@@ -466,177 +236,6 @@ window.GAME_LEVELS = {
         "index": 24
       },
       {
-        "id": "I-L",
-        "a": "I",
-        "b": "L",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 25
-      },
-      {
-        "id": "I-O",
-        "a": "I",
-        "b": "O",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 26
-      },
-      {
-        "id": "J-M",
-        "a": "J",
-        "b": "M",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 27
-      },
-      {
-        "id": "J-K",
-        "a": "J",
-        "b": "K",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 28
-      },
-      {
-        "id": "J-U",
-        "a": "J",
-        "b": "U",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 29
-      },
-      {
-        "id": "K-M",
-        "a": "K",
-        "b": "M",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 30
-      },
-      {
-        "id": "K-N",
-        "a": "K",
-        "b": "N",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 31
-      },
-      {
-        "id": "K-L",
-        "a": "K",
-        "b": "L",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 32
-      },
-      {
-        "id": "K-P",
-        "a": "K",
-        "b": "P",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 33
-      },
-      {
-        "id": "K-W",
-        "a": "K",
-        "b": "W",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 34
-      },
-      {
-        "id": "L-N",
-        "a": "L",
-        "b": "N",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 35
-      },
-      {
-        "id": "L-O",
-        "a": "L",
-        "b": "O",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 36
-      },
-      {
-        "id": "L-R",
-        "a": "L",
-        "b": "R",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 37
-      },
-      {
-        "id": "L-T",
-        "a": "L",
-        "b": "T",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 38
-      },
-      {
-        "id": "M-N",
-        "a": "M",
-        "b": "N",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 39
-      },
-      {
-        "id": "M-S",
-        "a": "M",
-        "b": "S",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 40
-      },
-      {
-        "id": "M-X",
-        "a": "M",
-        "b": "X",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 41
-      },
-      {
-        "id": "M-W",
-        "a": "M",
-        "b": "W",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 42
-      },
-      {
-        "id": "N-O",
-        "a": "N",
-        "b": "O",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 43
-      },
-      {
         "id": "N-S",
         "a": "N",
         "b": "S",
@@ -644,24 +243,6 @@ window.GAME_LEVELS = {
         "bend": 0,
         "kind": "大道",
         "index": 44
-      },
-      {
-        "id": "N-T",
-        "a": "N",
-        "b": "T",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 45
-      },
-      {
-        "id": "N-W",
-        "a": "N",
-        "b": "W",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 46
       },
       {
         "id": "N-X",
@@ -682,110 +263,20 @@ window.GAME_LEVELS = {
         "index": 48
       },
       {
-        "id": "O-T",
-        "a": "O",
-        "b": "T",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 49
-      },
-      {
-        "id": "O-W",
-        "a": "O",
-        "b": "W",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 50
-      },
-      {
-        "id": "O-Y",
-        "a": "O",
-        "b": "Y",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 51
-      },
-      {
-        "id": "P-Q",
-        "a": "P",
-        "b": "Q",
-        "strategic": false,
-        "bend": -55,
-        "kind": "小路",
-        "index": 52
-      },
-      {
-        "id": "Q-M",
-        "a": "Q",
-        "b": "M",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 53
-      },
-      {
-        "id": "Q-S",
-        "a": "Q",
-        "b": "S",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 54
-      },
-      {
-        "id": "Q-W",
-        "a": "Q",
-        "b": "W",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 55
-      },
-      {
-        "id": "Q-J",
-        "a": "Q",
-        "b": "J",
-        "strategic": false,
-        "bend": -65,
-        "kind": "小路",
-        "index": 56
-      },
-      {
         "id": "R-T",
         "a": "R",
         "b": "T",
         "strategic": false,
-        "bend": 15,
+        "bend": 45,
         "kind": "小路",
         "index": 57
-      },
-      {
-        "id": "R-O",
-        "a": "R",
-        "b": "O",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 58
-      },
-      {
-        "id": "R-W",
-        "a": "R",
-        "b": "W",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 59
       },
       {
         "id": "S-X",
         "a": "S",
         "b": "X",
         "strategic": false,
-        "bend": -35,
+        "bend": 105,
         "kind": "小路",
         "index": 60
       },
@@ -794,34 +285,16 @@ window.GAME_LEVELS = {
         "a": "T",
         "b": "Y",
         "strategic": false,
-        "bend": 35,
+        "bend": 90,
         "kind": "小路",
         "index": 61
-      },
-      {
-        "id": "G-Q",
-        "a": "G",
-        "b": "Q",
-        "strategic": false,
-        "bend": -120,
-        "kind": "小路",
-        "index": 62
-      },
-      {
-        "id": "G-S",
-        "a": "G",
-        "b": "S",
-        "strategic": false,
-        "bend": 80,
-        "kind": "小路",
-        "index": 63
       },
       {
         "id": "H-R",
         "a": "H",
         "b": "R",
         "strategic": false,
-        "bend": -20,
+        "bend": 50,
         "kind": "小路",
         "index": 64
       },
@@ -830,27 +303,153 @@ window.GAME_LEVELS = {
         "a": "H",
         "b": "T",
         "strategic": false,
-        "bend": -115,
-        "kind": "小路",
+        "bend": 0,
+        "kind": "大道",
         "index": 65
+      },
+      {
+        "id": "Y-K",
+        "a": "Y",
+        "b": "K",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 22
+      },
+      {
+        "id": "T-K",
+        "a": "T",
+        "b": "K",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 23
+      },
+      {
+        "id": "C-D",
+        "a": "C",
+        "b": "D",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 24
+      },
+      {
+        "id": "K-N",
+        "a": "K",
+        "b": "N",
+        "strategic": true,
+        "bend": 0,
+        "kind": "大道",
+        "index": 23
+      },
+      {
+        "id": "K-Q",
+        "a": "K",
+        "b": "Q",
+        "strategic": false,
+        "bend": -125,
+        "kind": "小路",
+        "index": 23
+      },
+      {
+        "id": "X-Q",
+        "a": "X",
+        "b": "Q",
+        "strategic": false,
+        "bend": 125,
+        "kind": "小路",
+        "index": 24
+      },
+      {
+        "id": "K-P",
+        "a": "K",
+        "b": "P",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 26
+      },
+      {
+        "id": "Q-N",
+        "a": "Q",
+        "b": "N",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 27
+      },
+      {
+        "id": "P-H",
+        "a": "P",
+        "b": "H",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 25
       },
       {
         "id": "D-P",
         "a": "D",
         "b": "P",
         "strategic": false,
-        "bend": 85,
-        "kind": "小路",
-        "index": 66
+        "bend": 0,
+        "kind": "大道",
+        "index": 26
       },
       {
-        "id": "F-R",
-        "a": "F",
+        "id": "E-P",
+        "a": "E",
+        "b": "P",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 27
+      },
+      {
+        "id": "R-K",
+        "a": "R",
+        "b": "K",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 28
+      },
+      {
+        "id": "P-R",
+        "a": "P",
         "b": "R",
         "strategic": false,
-        "bend": 125,
-        "kind": "小路",
-        "index": 67
+        "bend": 0,
+        "kind": "大道",
+        "index": 29
+      },
+      {
+        "id": "Q-S",
+        "a": "Q",
+        "b": "S",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 30
+      },
+      {
+        "id": "K-S",
+        "a": "K",
+        "b": "S",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 31
+      },
+      {
+        "id": "Q-D",
+        "a": "D",
+        "b": "Q",
+        "strategic": false,
+        "bend": -145,
+        "kind": "迷雾道路",
+        "index": 32
       }
     ]
   },
@@ -880,8 +479,8 @@ window.GAME_LEVELS = {
       {
         "id": "C",
         "name": "南渡寨",
-        "x": 610,
-        "y": 620,
+        "x": 694,
+        "y": 546,
         "power": 22,
         "owner": "neutral",
         "title": "中央王庭的南路门户"
@@ -907,8 +506,8 @@ window.GAME_LEVELS = {
       {
         "id": "F",
         "name": "南泽屯",
-        "x": 460,
-        "y": 700,
+        "x": 497,
+        "y": 680,
         "power": 24,
         "owner": "neutral",
         "title": "南方沼泽的门户"
@@ -929,15 +528,15 @@ window.GAME_LEVELS = {
         "x": 866,
         "y": 625,
         "power": 130,
-        "owner": "neutral",
+        "owner": "enemy",
         "bastion": false,
         "title": "南部道路的交叉锁钥"
       },
       {
         "id": "I",
         "name": "荒旗垒",
-        "x": 790,
-        "y": 764,
+        "x": 933,
+        "y": 760,
         "power": 99,
         "owner": "enemy",
         "title": "南方荒地的驻军"
@@ -1018,7 +617,7 @@ window.GAME_LEVELS = {
         "x": 1074,
         "y": 230,
         "power": 14,
-        "owner": "enemy",
+        "owner": "neutral",
         "title": "北路内部的绕行支点"
       },
       {
@@ -1036,16 +635,16 @@ window.GAME_LEVELS = {
         "x": 1096,
         "y": 60,
         "power": 47,
-        "owner": "enemy",
+        "owner": "neutral",
         "title": "金戈关背后的村落"
       },
       {
         "id": "T",
         "name": "晚樵村",
-        "x": 1206,
-        "y": 559,
+        "x": 1199,
+        "y": 572,
         "power": 17,
-        "owner": "enemy",
+        "owner": "neutral",
         "title": "落霞城背后的村落"
       },
       {
@@ -1081,7 +680,7 @@ window.GAME_LEVELS = {
         "x": 1354,
         "y": 54,
         "power": 14,
-        "owner": "enemy",
+        "owner": "neutral",
         "title": "东北方的隐蔽哨洞"
       },
       {
@@ -1090,7 +689,7 @@ window.GAME_LEVELS = {
         "x": 1350,
         "y": 760,
         "power": 16,
-        "owner": "enemy",
+        "owner": "neutral",
         "title": "东南方的偏僻船坞"
       },
       {
@@ -1116,8 +715,8 @@ window.GAME_LEVELS = {
       {
         "id": "R2",
         "name": "辉光镇",
-        "x": 911,
-        "y": 477,
+        "x": 916,
+        "y": 473,
         "power": 32,
         "owner": "neutral",
         "title": "编辑器新建城堡"
@@ -1359,24 +958,6 @@ window.GAME_LEVELS = {
         "index": 32
       },
       {
-        "id": "I-O",
-        "a": "I",
-        "b": "O",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 33
-      },
-      {
-        "id": "J-U",
-        "a": "J",
-        "b": "U",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 35
-      },
-      {
         "id": "J-Q",
         "a": "J",
         "b": "Q",
@@ -1429,15 +1010,6 @@ window.GAME_LEVELS = {
         "bend": 0,
         "kind": "大道",
         "index": 44
-      },
-      {
-        "id": "L-T",
-        "a": "L",
-        "b": "T",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 46
       },
       {
         "id": "M-N",
@@ -1494,15 +1066,6 @@ window.GAME_LEVELS = {
         "index": 56
       },
       {
-        "id": "O-T",
-        "a": "O",
-        "b": "T",
-        "strategic": false,
-        "bend": 0,
-        "kind": "大道",
-        "index": 57
-      },
-      {
         "id": "O-Y",
         "a": "O",
         "b": "Y",
@@ -1552,7 +1115,7 @@ window.GAME_LEVELS = {
         "a": "T",
         "b": "Y",
         "strategic": false,
-        "bend": 35,
+        "bend": -20,
         "kind": "小路",
         "index": 68
       },
@@ -1582,24 +1145,6 @@ window.GAME_LEVELS = {
         "bend": 0,
         "kind": "大道",
         "index": 73
-      },
-      {
-        "id": "J-S",
-        "a": "J",
-        "b": "S",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 61
-      },
-      {
-        "id": "J-G",
-        "a": "J",
-        "b": "G",
-        "strategic": true,
-        "bend": 0,
-        "kind": "大道",
-        "index": 62
       },
       {
         "id": "N-T",
@@ -1635,15 +1180,6 @@ window.GAME_LEVELS = {
         "strategic": false,
         "bend": 0,
         "kind": "大道",
-        "index": 61
-      },
-      {
-        "id": "H-T",
-        "a": "H",
-        "b": "T",
-        "strategic": true,
-        "bend": 170,
-        "kind": "小路",
         "index": 61
       },
       {
@@ -1719,18 +1255,81 @@ window.GAME_LEVELS = {
         "index": 65
       },
       {
-        "id": "G-S",
-        "a": "G",
-        "b": "S",
-        "strategic": false,
-        "bend": 0,
-        "kind": "小路",
-        "index": 66
-      },
-      {
         "id": "G-M",
         "a": "G",
         "b": "M",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 67
+      },
+      {
+        "id": "J-S",
+        "a": "J",
+        "b": "S",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 65
+      },
+      {
+        "id": "J-G",
+        "a": "J",
+        "b": "G",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 66
+      },
+      {
+        "id": "S-G",
+        "a": "S",
+        "b": "G",
+        "strategic": true,
+        "bend": 0,
+        "kind": "大道",
+        "index": 67
+      },
+      {
+        "id": "U-J",
+        "a": "U",
+        "b": "J",
+        "strategic": true,
+        "bend": 0,
+        "kind": "大道",
+        "index": 67
+      },
+      {
+        "id": "F-H",
+        "a": "F",
+        "b": "H",
+        "strategic": false,
+        "bend": 0,
+        "kind": "大道",
+        "index": 68
+      },
+      {
+        "id": "T-L",
+        "a": "T",
+        "b": "L",
+        "strategic": true,
+        "bend": 0,
+        "kind": "大道",
+        "index": 67
+      },
+      {
+        "id": "T-O",
+        "a": "T",
+        "b": "O",
+        "strategic": true,
+        "bend": 0,
+        "kind": "大道",
+        "index": 67
+      },
+      {
+        "id": "I-O",
+        "a": "I",
+        "b": "O",
         "strategic": false,
         "bend": 0,
         "kind": "大道",
